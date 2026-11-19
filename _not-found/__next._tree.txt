@@ -1,2 +1,2 @@
-:HL["/StateSpan-pages/_next/static/chunks/0.~pjln~wezi6.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"C0leTDsj9luSqYtzgVCVi"}
+:HL["/StateSpan-pages/_next/static/chunks/0jqgc_3nk0-eh.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"tGGQ6zFInvevm-dh6v5aB"}
